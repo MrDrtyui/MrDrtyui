@@ -1,31 +1,12 @@
 # Hi, I'm Ilya
 
-Backend developer from Kazakhstan focused on **.NET, Go, distributed systems, and backend infrastructure**.
+I'm a **DevOps engineer** from Kazakhstan. I automate deployments and run services on Linux.
 
-Gold Medalist at **WorldSkills Kazakhstan 2025** in Software Applications Development and Kazakhstan representative at **WorldSkills Shanghai 2026**.
+- **Containers & orchestration** · Docker, Kubernetes (K8s), Helm
+- **Infrastructure as code** · Terraform, Ansible
+- **CI/CD** · GitLab CI/CD, GitHub Actions
+- **Monitoring** · Prometheus, Grafana
 
-## Tech
+I also build backend services in **Go** and **C# (.NET)**.
 
-**Backend:** C#, .NET, ASP.NET Core, Entity Framework Core, Go, REST, gRPC  
-**Data & Messaging:** PostgreSQL, Redis, Apache Kafka  
-**Infrastructure:** Kubernetes, Docker, Nginx, Linux  
-**Other:** Git, TCP/IP, DNS, SSH
-
-## Projects
-
-- **Endfield** — Kubernetes-based platform for one-click service deployment and infrastructure visualization.
-- **Words** — Go backend for a language-learning application with PostgreSQL, JWT authentication, Docker, and AI integration.
-- **Go Auth Template** — backend template with authentication, PostgreSQL, refresh-token rotation, and layered architecture.
-- **TrainingDotNet** — .NET training projects and exercises built while preparing for WorldSkills.
-
-## Currently interested in
-
-- Go backend development
-- Microservices
-- Distributed systems
-- Kafka
-- Kubernetes
-
-### Links
-
-[LinkedIn](https://linkedin.com/in/ilay-krivoshapow)
+[Kubernetes lab](https://github.com/MrDrtyui/my-experiments/tree/main/test-endfield-myservice-ingress/infra) · [EndQuote CI/CD](https://github.com/MrDrtyui/EndQuote/blob/main/.github/workflows/endquote-production.yml) · [LinkedIn](https://linkedin.com/in/ilay-krivoshapow)
